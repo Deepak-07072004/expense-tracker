@@ -39,7 +39,9 @@ With the server running, open another terminal:
 
 ![Expense list](docs/screenshots/app.png)
 
-![After deleting](docs/screenshots/after-delete.png)
+
+
+![After editing](docs/screenshots/after-delete.png)
 
 ## Known limitations
 - No user accounts, so anyone with access sees the same data
@@ -49,10 +51,12 @@ With the server running, open another terminal:
 - The server port is written directly in the code
 
 ## AI development experience (Code0)
-_Fill in from your own Code0 sessions. Keep 3 to 5._
+
+I started from a basic project generated with Claude. I then used CodeZero to understand it, add a category field and extend the tests. I ran and checked everything myself, and fixed a bug in a test that CodeZero wrote. I used CodeZero with an OpenRouter free model because GitHub Copilot returned a 403 error.
 
 | # | Task | How Code0 helped | What I verified myself | Outcome |
 |---|------|------------------|------------------------|---------|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
+| 1 |Understand the add-expense flow | CodeZero (OpenRouter free model) read the files and summarised the flow | Its answer skipped saveExpense in App.jsx and router.post in routes/expenses.js, which I found in the code | I understand the path from the form to the database |
+| 2 | Add a category field | CodeZero planned it and edited the model, form and list | I added, refreshed and edited an expense in the browser | The category is saved and kept after editing |
+| 3 |Test and debug the category feature | CodeZero expanded test.js but could not finish verifying it | I ran npm test, found the test read one response twice, and fixed it | All tests passed |
+
