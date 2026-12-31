@@ -39,7 +39,7 @@ With the server running, open another terminal:
 
 ![Expense list](docs/screenshots/app.png)
 
-
+![Edit](docs/screenshots/edit.png)
 
 ![After editing](docs/screenshots/after-delete.png)
 
