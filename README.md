@@ -52,7 +52,7 @@ With the server running, open another terminal:
 
 ## AI development experience (Code0)
 
-I started from a basic project generated with Claude. I then used CodeZero to understand it, add a category field and extend the tests. I ran and checked everything myself, and fixed a bug in a test that CodeZero wrote. I used CodeZero with an OpenRouter free model because GitHub Copilot returned a 403 error.
+<!-- I started from a basic project generated with Claude. I then used CodeZero to understand it, add a category field and extend the tests. I ran and checked everything myself, and fixed a bug in a test that CodeZero wrote. I used CodeZero with an OpenRouter free model because GitHub Copilot returned a 403 error. -->
 
 | # | Task | How Code0 helped | What I verified myself | Outcome |
 |---|------|------------------|------------------------|---------|
