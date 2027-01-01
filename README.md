@@ -7,6 +7,19 @@ A small MERN app that helps you record daily spending and see where the money go
 - Running total of all expenses
 - Validation in the browser and on the server, with readable error messages
 
+
+## Features
+- Add, view, edit and delete expenses
+- Category for each expense (Food, Travel, Other)
+- Running total of all expenses
+- Validation in the browser and on the server, with readable error messages
+
+## User workflows
+1. Add: enter a title and amount, choose a category, then click "Add expense".
+2. View: see all expenses and the total.
+3. Edit: click "Edit", change the values, then click "Save changes".
+4. Delete: click "Delete".
+
 ## Technologies
 MongoDB, Mongoose, Express 5, React 18, Vite, Node.js
 
@@ -37,6 +50,7 @@ With the server running, open another terminal:
 
     cd server && npm test
 
+## Screenshots
 ![Expense list](docs/screenshots/app.png)
 
 ![Edit](docs/screenshots/edit.png)
