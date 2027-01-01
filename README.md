@@ -4,12 +4,6 @@ A small MERN app that helps you record daily spending and see where the money go
 
 ## Features
 - Add, view, edit and delete expenses
-- Running total of all expenses
-- Validation in the browser and on the server, with readable error messages
-
-
-## Features
-- Add, view, edit and delete expenses
 - Category for each expense (Food, Travel, Other)
 - Running total of all expenses
 - Validation in the browser and on the server, with readable error messages
